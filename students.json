@@ -1,0 +1,25 @@
+[
+    {
+        "ma": "48",
+        "ho_ten": "abcd",
+        "danh_sach_mon": [
+            {
+                "ma": "comp",
+                "ten": "python dev",
+                "giua_ky": 7.0,
+                "cuoi_ky": 8.0,
+                "tin_chi": 3,
+                "gpa_mon": 7.6
+            },
+            {
+                "ma": "mili",
+                "ten": "qp",
+                "giua_ky": 7.0,
+                "cuoi_ky": 7.2,
+                "tin_chi": 2,
+                "gpa_mon": 7.120000000000001
+            }
+        ],
+        "gpa_tong": 7.4079999999999995
+    }
+]
